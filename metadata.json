@@ -1,0 +1,6 @@
+{
+  "name": "Димерка 3D 2",
+  "description": "3D пригодницька гра у реальному селищі Велика Димерка з чотирма героями (Діма, Артём, Каріна, Марко), PBR-текстурами, об'ємним світлом, bloom, GPU-частинками та кольорокорекцією.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
