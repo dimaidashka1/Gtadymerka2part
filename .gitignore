@@ -17,6 +17,8 @@ local.properties
 .env
 debug.keystore
 .android-preview/
-.build-outputs/
+.build-outputs/*
 *.apk
 *.aab
+!APK_DOWNLOAD/app-debug.apk
+!.build-outputs/app-debug.apk
